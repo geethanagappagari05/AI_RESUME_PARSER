@@ -1,3 +1,7 @@
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+
+https://github.com/user-attachments/assets/2835e9d3-bcf6-4882-a348-f42f7d63bb7d
+
 # AI_RESUME_PARSER
 AI BASED RESUME PARSER AND SKILL 
 
